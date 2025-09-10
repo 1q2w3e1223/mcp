@@ -1,0 +1,228 @@
+/* 全局样式 */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #f8f9fa;
+}
+
+/* 侧边栏样式 */
+.sidebar {
+    position: fixed;
+    top: 0;
+    bottom: 0;
+    left: 0;
+    z-index: 100;
+    padding: 0;
+    box-shadow: inset -1px 0 0 rgba(0, 0, 0, .1);
+    height: 100vh;
+}
+
+.sidebar-header {
+    padding: 1rem;
+    margin-bottom: 1rem;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.sidebar .nav-link {
+    font-weight: 500;
+    color: rgba(255, 255, 255, 0.65);
+    padding: 0.8rem 1rem;
+    margin: 0.2rem 0;
+    display: flex;
+    align-items: center;
+}
+
+.sidebar .nav-link:hover {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.1);
+    border-radius: 0.25rem;
+}
+
+.sidebar .nav-link.active {
+    color: #fff;
+    background-color: rgba(255, 255, 255, 0.2);
+    border-radius: 0.25rem;
+}
+
+.sidebar .nav-link i {
+    margin-right: 10px;
+}
+
+/* 聊天区域样式 */
+.chat-container {
+    display: flex;
+    flex-direction: column;
+    height: calc(100vh - 150px);
+    background-color: #fff;
+    border-radius: 10px;
+    box-shadow: 0 0.125rem 0.25rem rgba(0, 0, 0, 0.075);
+    overflow: hidden;
+}
+
+.chat-messages {
+    flex-grow: 1;
+    padding: 1rem;
+    overflow-y: auto;
+}
+
+.chat-input-area {
+    padding: 1rem;
+    background-color: #f8f9fa;
+    border-top: 1px solid #dee2e6;
+}
+
+.message-container {
+    margin-bottom: 1rem;
+    max-width: 80%;
+    clear: both;
+}
+
+.user-message {
+    float: right;
+    background-color: #007bff;
+    color: white;
+    border-radius: 1rem 0 1rem 1rem;
+    padding: 0.75rem;
+}
+
+.agent-message {
+    float: left;
+    background-color: #f1f3f5;
+    color: #212529;
+    border-radius: 0 1rem 1rem 1rem;
+    padding: 0.75rem;
+}
+
+.agent-message pre {
+    background-color: #2d2d2d;
+    border-radius: 0.25rem;
+    padding: 0.5rem;
+    color: #f8f8f2;
+    overflow-x: auto;
+}
+
+.agent-message code {
+    font-family: 'Courier New', Courier, monospace;
+    background-color: rgba(0, 0, 0, 0.05);
+    padding: 0.2em 0.4em;
+    border-radius: 3px;
+}
+
+.agent-message table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-bottom: 1rem;
+}
+
+.agent-message th, .agent-message td {
+    border: 1px solid #dee2e6;
+    padding: 0.5rem;
+}
+
+.agent-message th {
+    background-color: #f8f9fa;
+}
+
+.system-message {
+    text-align: center;
+    color: #6c757d;
+    margin: 1rem 0;
+    font-style: italic;
+}
+
+/* 工具表格样式 */
+.tools-table {
+    margin-top: 1rem;
+}
+
+/* 加载动画 */
+.loading {
+    display: inline-block;
+    position: relative;
+    width: 80px;
+    height: 15px;
+}
+
+.loading div {
+    position: absolute;
+    width: 13px;
+    height: 13px;
+    border-radius: 50%;
+    background: #007bff;
+    animation-timing-function: cubic-bezier(0, 1, 1, 0);
+}
+
+.loading div:nth-child(1) {
+    left: 8px;
+    animation: loading1 0.6s infinite;
+}
+
+.loading div:nth-child(2) {
+    left: 8px;
+    animation: loading2 0.6s infinite;
+}
+
+.loading div:nth-child(3) {
+    left: 32px;
+    animation: loading2 0.6s infinite;
+}
+
+.loading div:nth-child(4) {
+    left: 56px;
+    animation: loading3 0.6s infinite;
+}
+
+@keyframes loading1 {
+    0% {
+        transform: scale(0);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+@keyframes loading2 {
+    0% {
+        transform: translate(0, 0);
+    }
+    100% {
+        transform: translate(24px, 0);
+    }
+}
+
+@keyframes loading3 {
+    0% {
+        transform: scale(1);
+    }
+    100% {
+        transform: scale(0);
+    }
+}
+
+/* 执行计划模态框样式 */
+.plan-steps-table {
+    font-size: 0.9rem;
+}
+
+.plan-summary {
+    background-color: #f8f9fa;
+    border-radius: 5px;
+    padding: 1rem;
+}
+
+/* 响应式调整 */
+@media (max-width: 767.98px) {
+    .sidebar {
+        position: static;
+        height: auto;
+        padding-top: 1rem;
+    }
+
+    .chat-container {
+        height: calc(100vh - 250px);
+    }
+
+    .message-container {
+        max-width: 90%;
+    }
+}
+

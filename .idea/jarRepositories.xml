@@ -1,0 +1,60 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="RemoteRepositoriesConfiguration">
+    <remote-repository>
+      <option name="id" value="public" />
+      <option name="name" value="阿里云公共仓库" />
+      <option name="url" value="http://maven.58corp.com:8058/nexus/content/groups/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="nexus-58-snapshots" />
+      <option name="name" value="58同城快照版本仓库" />
+      <option name="url" value="http://maven.58corp.com:8058/nexus/content/groups/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="google" />
+      <option name="name" value="阿里云Google仓库镜像" />
+      <option name="url" value="http://maven.58corp.com:8058/nexus/content/groups/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="spring-plugin" />
+      <option name="name" value="阿里云Spring插件仓库镜像" />
+      <option name="url" value="http://maven.58corp.com:8058/nexus/content/groups/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="Central Repository" />
+      <option name="url" value="http://maven.58corp.com:8058/nexus/content/groups/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="apache snapshots" />
+      <option name="name" value="阿里云Apache快照仓库镜像" />
+      <option name="url" value="http://maven.58corp.com:8058/nexus/content/groups/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="spring" />
+      <option name="name" value="阿里云Spring仓库镜像" />
+      <option name="url" value="http://maven.58corp.com:8058/nexus/content/groups/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="nexus-58-releases" />
+      <option name="name" value="58同城发布版本仓库" />
+      <option name="url" value="http://maven.58corp.com:8058/nexus/content/groups/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="central" />
+      <option name="name" value="Maven Central repository" />
+      <option name="url" value="https://repo1.maven.org/maven2" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="jboss.community" />
+      <option name="name" value="JBoss Community repository" />
+      <option name="url" value="https://repository.jboss.org/nexus/content/repositories/public/" />
+    </remote-repository>
+    <remote-repository>
+      <option name="id" value="nexus-58-3rd-releases" />
+      <option name="name" value="58同城第三方依赖仓库" />
+      <option name="url" value="http://maven.58corp.com:8058/nexus/content/groups/public/" />
+    </remote-repository>
+  </component>
+</project>
